@@ -6,6 +6,7 @@ message: "Put it in positive form: '%s' for '%s' (Rule 11)."
 link: https://www.gutenberg.org/ebooks/37134
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:

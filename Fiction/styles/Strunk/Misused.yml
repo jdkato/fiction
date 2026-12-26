@@ -5,6 +5,7 @@ message: "Use '%s' for '%s' (Chapter V)."
 link: https://www.gutenberg.org/ebooks/37134
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:

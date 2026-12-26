@@ -6,6 +6,7 @@ message: "Omit needless words: '%s' for '%s' (Rule 13)."
 link: https://www.gutenberg.org/ebooks/37134
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
@@ -31,7 +32,7 @@ tests:
     input: |
       He is a man who is very ambitious, owing to the fact that he left in a hasty manner.
     want: |
-      1:1:Strunk.Needless:Omit needless words: 'he' for 'He is a man who' (Rule 13).
+      1:1:Strunk.Needless:Omit needless words: 'He' for 'He is a man who' (Rule 13).
       1:36:Strunk.Needless:Omit needless words: 'since' for 'owing to the fact that' (Rule 13).
       1:67:Strunk.Needless:Omit needless words: 'hastily' for 'in a hasty manner' (Rule 13).
   - name: clean

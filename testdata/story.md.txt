@@ -37,7 +37,7 @@ fixtures/story.md:17:1:Strunk.ActiveVoice:Substitute a verb in the active voice 
 fixtures/story.md:17:70:Strunk.Positive:Put it in positive form: 'dishonest' for 'not honest' (Rule 11).
 fixtures/story.md:17:89:Strunk.Positive:Put it in positive form: 'forgot' for 'did not remember' (Rule 11).
 fixtures/story.md:17:97:Palahniuk.ThoughtVerbs:Unpack the thought verb 'remember': show what the character does instead.
-fixtures/story.md:17:116:Strunk.Needless:Omit needless words: 'he' for 'He is a man who' (Rule 13).
+fixtures/story.md:17:116:Strunk.Needless:Omit needless words: 'He' for 'He is a man who' (Rule 13).
 fixtures/story.md:17:119:Narration.PresentTense:Present tense in narration: 'is'.
 fixtures/story.md:17:135:Fiction.Intensifiers:Intensifier 'very': find the stronger word instead.
 fixtures/story.md:17:135:Strunk.Hackneyed:Use sparingly; where emphasis is necessary, use words strong in themselves: 'very' (Chapter V).
